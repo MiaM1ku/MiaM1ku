@@ -1,9 +1,9 @@
-# 定时从落雪查分器拉舞萌 B50，写进 assets/data/maimai.json；有变化就提交并重新发布 Pages
+# 每天凌晨从落雪查分器拉舞萌 B50，写进 assets/data/maimai.json；有变化就提交并重新发布 Pages
 name: Update maimai scores
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # 每 30 分钟（GitHub 的定时任务高峰期可能晚几分钟）
+    - cron: "0 20 * * *"     # 每天北京时间凌晨 4 点（UTC 20:00）；GitHub 的定时任务可能晚几分钟到半小时
   workflow_dispatch:          # 打完歌想马上更新：Actions 页面手动点 Run workflow
 
 permissions:
