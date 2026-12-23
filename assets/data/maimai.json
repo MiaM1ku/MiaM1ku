@@ -1,22 +1,22 @@
 {
   "source": "落雪咖啡屋 maimai DX 查分器 (maimai.lxns.net)",
-  "updated_at": "2026-12-20T21:09:26+08:00",
+  "updated_at": "2026-12-22T14:04:58Z",
   "player": {
     "name": "ＭｉａＭ１ｋｕ",
-    "rating": 8732,
+    "rating": 8887,
     "trophy": "新人出道",
-    "star": 50,
+    "star": 53,
     "icon": "https://assets.lxns.net/maimai/icon/556001.png",
     "since": "2026-11-23"
   },
   "summary": {
-    "b15_total": 2622,
-    "b35_total": 6110,
-    "b15_avg": 174.8,
-    "b35_avg": 174.6,
-    "max_level": 10.8,
+    "b15_total": 2672,
+    "b35_total": 6215,
+    "b15_avg": 178.1,
+    "b35_avg": 177.6,
+    "max_level": 11,
     "count_ge_99": 9,
-    "count_ge_97": 38
+    "count_ge_97": 40
   },
   "b15": [
     {
@@ -28,6 +28,8 @@
       "achievements": 97.5391,
       "rank": "S",
       "dx_rating": 204,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1838.png"
     },
     {
@@ -39,7 +41,22 @@
       "achievements": 98.696,
       "rank": "S+",
       "dx_rating": 194,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1857.png"
+    },
+    {
+      "id": 1864,
+      "title": "少女レイ",
+      "type": "dx",
+      "difficulty": "EXPERT",
+      "level_value": 9.9,
+      "achievements": 97.5944,
+      "rank": "S",
+      "dx_rating": 193,
+      "fc": null,
+      "fs": null,
+      "jacket": "https://assets.lxns.net/maimai/jacket/1864.png"
     },
     {
       "id": 1865,
@@ -50,6 +67,8 @@
       "achievements": 97.0751,
       "rank": "S",
       "dx_rating": 192,
+      "fc": null,
+      "fs": "sync",
       "jacket": "https://assets.lxns.net/maimai/jacket/1865.png"
     },
     {
@@ -61,6 +80,8 @@
       "achievements": 97.0223,
       "rank": "S",
       "dx_rating": 190,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1840.png"
     },
     {
@@ -72,6 +93,8 @@
       "achievements": 97.494,
       "rank": "S",
       "dx_rating": 189,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1836.png"
     },
     {
@@ -83,6 +106,8 @@
       "achievements": 97.9515,
       "rank": "S",
       "dx_rating": 180,
+      "fc": null,
+      "fs": "sync",
       "jacket": "https://assets.lxns.net/maimai/jacket/1866.png"
     },
     {
@@ -90,10 +115,12 @@
       "title": "ゆりかご",
       "type": "dx",
       "difficulty": "EXPERT",
-      "level_value": 9.0,
+      "level_value": 9,
       "achievements": 98.0647,
       "rank": "S+",
       "dx_rating": 179,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1833.png"
     },
     {
@@ -105,6 +132,8 @@
       "achievements": 98.6847,
       "rank": "S+",
       "dx_rating": 174,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1812.png"
     },
     {
@@ -116,6 +145,8 @@
       "achievements": 98.8807,
       "rank": "S+",
       "dx_rating": 170,
+      "fc": null,
+      "fs": "sync",
       "jacket": "https://assets.lxns.net/maimai/jacket/1806.png"
     },
     {
@@ -127,6 +158,8 @@
       "achievements": 95.8654,
       "rank": "AAA",
       "dx_rating": 167,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1867.png"
     },
     {
@@ -138,54 +171,64 @@
       "achievements": 99.4561,
       "rank": "SS",
       "dx_rating": 161,
+      "fc": "fcp",
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1867.png"
+    },
+    {
+      "id": 1851,
+      "title": "ハオ",
+      "type": "dx",
+      "difficulty": "EXPERT",
+      "level_value": 9.9,
+      "achievements": 96.5722,
+      "rank": "AAA",
+      "dx_rating": 160,
+      "fc": null,
+      "fs": null,
+      "jacket": "https://assets.lxns.net/maimai/jacket/1851.png"
+    },
+    {
+      "id": 1951,
+      "title": "サイエンス",
+      "type": "dx",
+      "difficulty": "EXPERT",
+      "level_value": 10,
+      "achievements": 95.2987,
+      "rank": "AAA",
+      "dx_rating": 160,
+      "fc": null,
+      "fs": null,
+      "jacket": "https://assets.lxns.net/maimai/jacket/1951.png"
     },
     {
       "id": 1918,
       "title": "ニルヴの心臓",
       "type": "dx",
       "difficulty": "ADVANCED",
-      "level_value": 8.0,
+      "level_value": 8,
       "achievements": 98.491,
       "rank": "S+",
       "dx_rating": 159,
+      "fc": null,
+      "fs": "sync",
       "jacket": "https://assets.lxns.net/maimai/jacket/1918.png"
-    },
-    {
-      "id": 1868,
-      "title": "RED",
-      "type": "dx",
-      "difficulty": "EXPERT",
-      "level_value": 9.7,
-      "achievements": 95.9762,
-      "rank": "AAA",
-      "dx_rating": 156,
-      "jacket": "https://assets.lxns.net/maimai/jacket/1868.png"
-    },
-    {
-      "id": 1809,
-      "title": "Åntinomiε",
-      "type": "dx",
-      "difficulty": "ADVANCED",
-      "level_value": 9.5,
-      "achievements": 96.5213,
-      "rank": "AAA",
-      "dx_rating": 154,
-      "jacket": "https://assets.lxns.net/maimai/jacket/1809.png"
-    },
-    {
-      "id": 1856,
-      "title": "MIRA",
-      "type": "dx",
-      "difficulty": "EXPERT",
-      "level_value": 9.5,
-      "achievements": 95.9888,
-      "rank": "AAA",
-      "dx_rating": 153,
-      "jacket": "https://assets.lxns.net/maimai/jacket/1856.png"
     }
   ],
   "b35": [
+    {
+      "id": 1794,
+      "title": "オーバーライド",
+      "type": "dx",
+      "difficulty": "EXPERT",
+      "level_value": 11,
+      "achievements": 97.2047,
+      "rank": "S",
+      "dx_rating": 213,
+      "fc": null,
+      "fs": null,
+      "jacket": "https://assets.lxns.net/maimai/jacket/1794.png"
+    },
     {
       "id": 641,
       "title": "Calamity Fortune",
@@ -195,7 +238,22 @@
       "achievements": 99.8053,
       "rank": "SS+",
       "dx_rating": 195,
+      "fc": "fcp",
+      "fs": "sync",
       "jacket": "https://assets.lxns.net/maimai/jacket/641.png"
+    },
+    {
+      "id": 1346,
+      "title": "春を告げる",
+      "type": "dx",
+      "difficulty": "EXPERT",
+      "level_value": 9.8,
+      "achievements": 98.0077,
+      "rank": "S+",
+      "dx_rating": 194,
+      "fc": null,
+      "fs": null,
+      "jacket": "https://assets.lxns.net/maimai/jacket/1346.png"
     },
     {
       "id": 731,
@@ -206,6 +264,8 @@
       "achievements": 97.4528,
       "rank": "S",
       "dx_rating": 191,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/731.png"
     },
     {
@@ -217,6 +277,8 @@
       "achievements": 97.4063,
       "rank": "S",
       "dx_rating": 190,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1485.png"
     },
     {
@@ -228,6 +290,8 @@
       "achievements": 97.2119,
       "rank": "S",
       "dx_rating": 188,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1069.png"
     },
     {
@@ -235,10 +299,12 @@
       "title": "Re:Unknown X",
       "type": "dx",
       "difficulty": "ADVANCED",
-      "level_value": 9.0,
+      "level_value": 9,
       "achievements": 99.2929,
       "rank": "SS",
       "dx_rating": 185,
+      "fc": "fc",
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1720.png"
     },
     {
@@ -250,6 +316,8 @@
       "achievements": 99.6474,
       "rank": "SS+",
       "dx_rating": 185,
+      "fc": "fc",
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1471.png"
     },
     {
@@ -261,6 +329,8 @@
       "achievements": 99.6211,
       "rank": "SS+",
       "dx_rating": 182,
+      "fc": null,
+      "fs": "sync",
       "jacket": "https://assets.lxns.net/maimai/jacket/1469.png"
     },
     {
@@ -272,6 +342,8 @@
       "achievements": 97.9079,
       "rank": "S",
       "dx_rating": 182,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/844.png"
     },
     {
@@ -283,6 +355,8 @@
       "achievements": 99.1851,
       "rank": "SS",
       "dx_rating": 181,
+      "fc": "fc",
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1563.png"
     },
     {
@@ -290,10 +364,12 @@
       "title": "渦状銀河のシンフォニエッタ",
       "type": "standard",
       "difficulty": "ADVANCED",
-      "level_value": 9.0,
+      "level_value": 9,
       "achievements": 98.5488,
       "rank": "S+",
       "dx_rating": 180,
+      "fc": "fc",
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1103.png"
     },
     {
@@ -301,10 +377,12 @@
       "title": "Don't Fight The Music",
       "type": "dx",
       "difficulty": "ADVANCED",
-      "level_value": 9.0,
+      "level_value": 9,
       "achievements": 98.2719,
       "rank": "S+",
       "dx_rating": 179,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1472.png"
     },
     {
@@ -316,6 +394,8 @@
       "achievements": 98.9572,
       "rank": "S+",
       "dx_rating": 178,
+      "fc": "fc",
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1753.png"
     },
     {
@@ -327,6 +407,8 @@
       "achievements": 99.5972,
       "rank": "SS+",
       "dx_rating": 178,
+      "fc": "fcp",
+      "fs": "sync",
       "jacket": "https://assets.lxns.net/maimai/jacket/841.png"
     },
     {
@@ -338,6 +420,8 @@
       "achievements": 99.5319,
       "rank": "SS+",
       "dx_rating": 178,
+      "fc": "fc",
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1698.png"
     },
     {
@@ -349,6 +433,8 @@
       "achievements": 98.8221,
       "rank": "S+",
       "dx_rating": 176,
+      "fc": null,
+      "fs": "sync",
       "jacket": "https://assets.lxns.net/maimai/jacket/1391.png"
     },
     {
@@ -360,6 +446,8 @@
       "achievements": 98.8183,
       "rank": "S+",
       "dx_rating": 176,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1276.png"
     },
     {
@@ -367,10 +455,12 @@
       "title": "Lia=Fail",
       "type": "dx",
       "difficulty": "ADVANCED",
-      "level_value": 9.0,
+      "level_value": 9,
       "achievements": 97.5846,
       "rank": "S",
       "dx_rating": 175,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1364.png"
     },
     {
@@ -378,10 +468,12 @@
       "title": "色は匂へど散りぬるを",
       "type": "dx",
       "difficulty": "EXPERT",
-      "level_value": 9.0,
+      "level_value": 9,
       "achievements": 97.5359,
       "rank": "S",
       "dx_rating": 175,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/535.png"
     },
     {
@@ -393,6 +485,8 @@
       "achievements": 98.6311,
       "rank": "S+",
       "dx_rating": 174,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1577.png"
     },
     {
@@ -404,6 +498,8 @@
       "achievements": 96.7942,
       "rank": "AAA",
       "dx_rating": 173,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/853.png"
     },
     {
@@ -415,6 +511,8 @@
       "achievements": 95.8289,
       "rank": "AAA",
       "dx_rating": 173,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1568.png"
     },
     {
@@ -426,6 +524,8 @@
       "achievements": 96.5738,
       "rank": "AAA",
       "dx_rating": 173,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1692.png"
     },
     {
@@ -437,6 +537,8 @@
       "achievements": 98.9169,
       "rank": "S+",
       "dx_rating": 172,
+      "fc": "fc",
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/835.png"
     },
     {
@@ -448,6 +550,8 @@
       "achievements": 98.885,
       "rank": "S+",
       "dx_rating": 172,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/681.png"
     },
     {
@@ -459,6 +563,8 @@
       "achievements": 97.6859,
       "rank": "S",
       "dx_rating": 171,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1043.png"
     },
     {
@@ -470,6 +576,8 @@
       "achievements": 98.7996,
       "rank": "S+",
       "dx_rating": 170,
+      "fc": "fc",
+      "fs": "sync",
       "jacket": "https://assets.lxns.net/maimai/jacket/1566.png"
     },
     {
@@ -481,6 +589,8 @@
       "achievements": 100.0923,
       "rank": "SSS",
       "dx_rating": 168,
+      "fc": "fcp",
+      "fs": "fsd",
       "jacket": "https://assets.lxns.net/maimai/jacket/1461.png"
     },
     {
@@ -492,7 +602,22 @@
       "achievements": 95.2699,
       "rank": "AAA",
       "dx_rating": 168,
+      "fc": null,
+      "fs": "sync",
       "jacket": "https://assets.lxns.net/maimai/jacket/1358.png"
+    },
+    {
+      "id": 1122,
+      "title": "アンドロイドガール",
+      "type": "dx",
+      "difficulty": "EXPERT",
+      "level_value": 10.4,
+      "achievements": 95.9208,
+      "rank": "AAA",
+      "dx_rating": 167,
+      "fc": null,
+      "fs": null,
+      "jacket": "https://assets.lxns.net/maimai/jacket/1122.png"
     },
     {
       "id": 1235,
@@ -503,7 +628,22 @@
       "achievements": 97.7853,
       "rank": "S",
       "dx_rating": 166,
+      "fc": null,
+      "fs": "sync",
       "jacket": "https://assets.lxns.net/maimai/jacket/1235.png"
+    },
+    {
+      "id": 1629,
+      "title": "熱異常",
+      "type": "dx",
+      "difficulty": "EXPERT",
+      "level_value": 10.2,
+      "achievements": 96.6751,
+      "rank": "AAA",
+      "dx_rating": 165,
+      "fc": null,
+      "fs": null,
+      "jacket": "https://assets.lxns.net/maimai/jacket/1629.png"
     },
     {
       "id": 1572,
@@ -514,6 +654,8 @@
       "achievements": 95.1823,
       "rank": "AAA",
       "dx_rating": 163,
+      "fc": null,
+      "fs": null,
       "jacket": "https://assets.lxns.net/maimai/jacket/1572.png"
     },
     {
@@ -521,55 +663,13 @@
       "title": "Λzure Vixen",
       "type": "dx",
       "difficulty": "ADVANCED",
-      "level_value": 8.0,
+      "level_value": 8,
       "achievements": 98.3482,
       "rank": "S+",
       "dx_rating": 159,
+      "fc": "fcp",
+      "fs": "sync",
       "jacket": "https://assets.lxns.net/maimai/jacket/1686.png"
-    },
-    {
-      "id": 1462,
-      "title": "VSpook!",
-      "type": "dx",
-      "difficulty": "ADVANCED",
-      "level_value": 8.0,
-      "achievements": 98.263,
-      "rank": "S+",
-      "dx_rating": 159,
-      "jacket": "https://assets.lxns.net/maimai/jacket/1462.png"
-    },
-    {
-      "id": 1717,
-      "title": "LOSTPHANTASIA",
-      "type": "dx",
-      "difficulty": "EXPERT",
-      "level_value": 9.8,
-      "achievements": 96.6774,
-      "rank": "AAA",
-      "dx_rating": 159,
-      "jacket": "https://assets.lxns.net/maimai/jacket/1717.png"
-    },
-    {
-      "id": 1697,
-      "title": "ラビットホール",
-      "type": "dx",
-      "difficulty": "EXPERT",
-      "level_value": 9.8,
-      "achievements": 96.3555,
-      "rank": "AAA",
-      "dx_rating": 158,
-      "jacket": "https://assets.lxns.net/maimai/jacket/1697.png"
-    },
-    {
-      "id": 315,
-      "title": "深海少女",
-      "type": "standard",
-      "difficulty": "EXPERT",
-      "level_value": 9.9,
-      "achievements": 95.3176,
-      "rank": "AAA",
-      "dx_rating": 158,
-      "jacket": "https://assets.lxns.net/maimai/jacket/315.png"
     }
   ]
 }
