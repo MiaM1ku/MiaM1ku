@@ -106,7 +106,7 @@ def write(out):
         json.dump(data, f, ensure_ascii=False, indent=2)
     os.chmod(f.name, 0o644)
     os.replace(f.name, out)
-    print(f"ok: rating {data['player']['rating']}, {len(b15)}+{len(b35)} 首")
+    print(f"ok: rating {data['player']['rating']}, {len(data['b15'])}+{len(data['b35'])} 首")
 
 def serve(port):
     import time
