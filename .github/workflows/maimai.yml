@@ -1,0 +1,48 @@
+# 定时从落雪查分器拉舞萌 B50，写进 assets/data/maimai.json；有变化就提交并重新发布 Pages
+name: Update maimai scores
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # 每 30 分钟（GitHub 的定时任务高峰期可能晚几分钟）
+  workflow_dispatch:          # 打完歌想马上更新：Actions 页面手动点 Run workflow
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: maimai
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch B50
+        env:
+          LXNS_DEV_TOKEN: ${{ secrets.LXNS_DEV_TOKEN }}
+          LXNS_FRIEND_CODE: ${{ secrets.LXNS_FRIEND_CODE }}
+        run: python3 .github/scripts/update_maimai.py assets/data/maimai.json
+      - name: Commit if changed
+        id: commit
+        run: |
+          if git diff --quiet -- assets/data/maimai.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/data/maimai.json
+            git commit -m "chore(maimai): 更新舞萌成绩"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      # 机器人用的 GITHUB_TOKEN 推送不会触发 static.yml，所以这里手动触发一次发布
+      - name: Redeploy Pages
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run static.yml --ref "${{ github.ref_name }}"

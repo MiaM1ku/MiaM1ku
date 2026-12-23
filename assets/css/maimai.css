@@ -1,0 +1,30 @@
+/* 舞萌 DX 区块：颜色全部取主页已有的变量，深浅主题自动跟随 */
+.mai-card{padding:28px;border-radius:var(--radius)}
+.mai-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.mai-icon{width:64px;height:64px;border-radius:16px;background:var(--fill-soft) center/cover;flex:none}
+.mai-name{font-size:20px;font-weight:700;color:var(--text)}
+.mai-trophy{display:inline-block;margin-top:4px;padding:2px 10px;border-radius:100px;font-size:12px;background:var(--accent-soft);border:1px solid var(--accent-line);color:var(--text-dim)}
+.mai-since{margin-top:6px;font-size:12px;color:var(--text-muted)}
+.mai-rating{margin-left:auto;text-align:right}
+.mai-rating b{display:inline-block;padding:4px 16px;border-radius:14px;color:#fff;font-size:28px;font-family:var(--font-mono);letter-spacing:-.02em}
+.mai-rating small{display:block;margin-top:4px;font-size:12px;color:var(--text-muted)}
+.mai-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 6px}
+.mai-stats div{padding:12px 8px;border-radius:16px;background:var(--fill-soft);text-align:center}
+.mai-stats b{display:block;font-size:20px;font-family:var(--font-mono);color:var(--text)}
+.mai-stats span{font-size:12px;color:var(--text-muted)}
+.mai-sub{margin:22px 0 10px;font-size:14px;font-weight:600;color:var(--text-dim)}
+.mai-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.mai-tile{position:relative;height:80px;border-radius:14px;overflow:hidden;background:var(--fill-soft) center/cover;color:#fff}
+.mai-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.25) 40%,rgba(0,0,0,.75))}
+.mai-tile>span{position:absolute;z-index:1;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.mai-tile[hidden]{display:none}
+.mai-t{left:8px;top:6px;right:38px;font-size:11px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mai-lv{right:6px;top:5px;padding:0 6px;border-radius:7px;font-size:11px;font-weight:700}
+.mai-lv.EXPERT{background:#e2455a}.mai-lv.ADVANCED{background:#f0a020}.mai-lv.MASTER{background:#9b51e0}.mai-lv.BASIC{background:#3bb36b}
+.mai-a{left:8px;bottom:21px;font-size:15px;font-weight:700;font-family:var(--font-mono)}
+.mai-r{left:8px;bottom:6px;font-size:11px;opacity:.85}
+.mai-rk{right:7px;bottom:6px;font-size:13px;font-weight:800;color:#ffe27a}
+.mai-more{display:block;margin:18px auto 0;padding:8px 18px;border:1px solid var(--accent-line);border-radius:100px;background:var(--accent-soft);color:var(--text);font:inherit;font-size:13px;cursor:pointer}
+.mai-more:hover{background:var(--fill-hover)}
+.mai-foot{margin-top:14px;font-size:12px;color:var(--text-muted);text-align:right}
+@media (max-width:560px){.mai-card{padding:20px}.mai-stats{grid-template-columns:repeat(2,1fr)}.mai-rating{margin-left:0;text-align:left}}

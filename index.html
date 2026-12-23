@@ -52,6 +52,7 @@
   </script>
 
   <link rel="stylesheet" href="assets/css/style.css?v=20261114b" />
+  <link rel="stylesheet" href="assets/css/maimai.css?v=20261223" />
 
   <script type="application/ld+json">
   {
@@ -87,6 +88,7 @@
       <a href="#about" class="nav-link" data-i18n="nav_about">关于</a>
       <a href="#stack" class="nav-link" data-i18n="nav_stack">技术栈</a>
       <a href="#projects" class="nav-link" data-i18n="nav_projects">项目</a>
+      <a href="#maimai" class="nav-link" data-i18n="nav_maimai">舞萌</a>
       <a href="#contact" class="nav-link" data-i18n="nav_contact">联系</a>
     </div>
     <button class="lang-toggle" id="langToggle" type="button" data-i18n-aria="aria_lang_switch" aria-label="切换语言">
@@ -444,9 +446,17 @@
       </div>
     </section>
 
+    <!-- 舞萌 DX：数据在 assets/data/maimai.json，由 .github/workflows/maimai.yml 定时更新 -->
+    <section class="section" id="maimai">
+      <h2 class="section-title"><span class="section-num">04</span> <span data-i18n="mai_title">舞萌 DX</span></h2>
+      <div class="mai-card glass" data-reveal>
+        <div id="mai-root" data-src="assets/data/maimai.json"></div>
+      </div>
+    </section>
+
     <!-- 联系 -->
     <section class="section" id="contact">
-      <h2 class="section-title"><span class="section-num">04</span> <span data-i18n="contact_title">联系我</span></h2>
+      <h2 class="section-title"><span class="section-num">05</span> <span data-i18n="contact_title">联系我</span></h2>
       <div class="contact-card glass" data-reveal>
         <div class="contact-glow" aria-hidden="true"></div>
         <h2 class="contact-headline" data-i18n="contact_headline">聊两句？</h2>
@@ -470,7 +480,7 @@
 
     <!-- 友情链接（页面最下面） -->
     <section class="section section-friends" id="friends">
-      <h2 class="section-title"><span class="section-num">05</span> <span data-i18n="friends_title">友情链接</span></h2>
+      <h2 class="section-title"><span class="section-num">06</span> <span data-i18n="friends_title">友情链接</span></h2>
       <div class="friends-grid">
         <!-- 添加友链：复制一个 <a>，设置链接、徽标和站点名称。 -->
         <a class="friend-card glass" data-reveal href="https://ikale.io" target="_blank" rel="noopener">
@@ -536,5 +546,6 @@
   <script src="assets/js/i18n.js?v=20261114b"></script>
   <script src="assets/js/shader.js?v=20261114b"></script>
   <script src="assets/js/script.js?v=20261114b"></script>
+  <script src="assets/js/maimai.js?v=20261223"></script>
 </body>
 </html>

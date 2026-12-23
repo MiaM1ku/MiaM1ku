@@ -14,6 +14,7 @@ const i18n = {
     nav_about: "关于",
     nav_stack: "技术栈",
     nav_projects: "项目",
+    nav_maimai: "舞萌",
     nav_contact: "联系",
     footer_brand: "MiaM1ku 的学习笔记",
 
@@ -133,6 +134,9 @@ const i18n = {
     proj_more_tag: "ALL",
     proj_more_desc: "GitHub 上还有一堆在折腾的小东西，慢慢翻。",
 
+    /* 舞萌 */
+    mai_title: "舞萌 DX",
+
     /* 联系 */
     contact_title: "联系我",
     contact_headline: "聊两句？",
@@ -161,6 +165,7 @@ const i18n = {
     nav_about: "About",
     nav_stack: "Stack",
     nav_projects: "Projects",
+    nav_maimai: "maimai",
     nav_contact: "Contact",
     footer_brand: "MiaM1ku's Study Notes",
 
@@ -271,6 +276,8 @@ const i18n = {
     proj_more: "More repos",
     proj_more_tag: "ALL",
     proj_more_desc: "Plenty more half-finished experiments on GitHub — take a look.",
+
+    mai_title: "maimai DX",
 
     contact_title: "Contact",
     contact_headline: "Let's talk",
